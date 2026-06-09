@@ -1,0 +1,34 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.rts</groupId>
+    <artifactId>rts-platform</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+
+    <packaging>pom</packaging>
+
+    <modules>
+
+        <module>rts-common</module>
+        <module>rts-agent-core</module>
+        <module>rts-cucumber</module>
+        <module>rts-analyzer</module>
+        <module>rts-admin</module>
+        <module>rts-demo-app</module>
+
+    </modules>
+
+    <properties>
+
+        <java.version>17.0.16</java.version>
+
+        <spring.boot.version>3.5.4</spring.boot.version>
+
+        <bytebuddy.version>1.17.7</bytebuddy.version>
+
+        <otel.version>1.52.0</otel.version>
+
+    </properties>
+
+</project>
